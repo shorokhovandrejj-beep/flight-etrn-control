@@ -1,0 +1,23 @@
+# зависимости и сборка
+node_modules
+dist
+dist-ssr
+*.local
+.vite
+
+# IDE / OS
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json
+Thumbs.db
+
+# логи
+*.log
+npm-debug.log*
+
+# окружение
+.env
+.env.*
+!.env.example
+coverage
